@@ -358,8 +358,26 @@ function show(){
     folder.append(el("h1","c",d.name),grid); window.scrollTo(0,0);
     grid.querySelectorAll("video").forEach(v=>watcher.observe(v));
     if(!even){
-      mason=new ResizeObserver(list=>list.forEach(({target:f})=>{ f.style.gridRowEnd="span "+Math.max(1,Math.ceil(f.offsetHeight)); }));
-      grid.querySelectorAll("figure").forEach(f=>mason.observe(f));
+      /* 작업마다 들어갈 줄(세로 칸)을 한 번 정하면 고정. 설명을 펼치면 같은 줄의 아래 작업만 밀려 내려감
+         (화면 폭이 바뀌어 줄 개수가 달라질 때만 다시 배치) */
+      const figs=[...grid.querySelectorAll("figure")];
+      let cols=0, queued=false;
+      const lay=()=>{
+        queued=false;
+        const n=getComputedStyle(grid).gridTemplateColumns.split(" ").length;
+        const fresh=n!==cols; cols=n;
+        const h=new Array(n).fill(0);
+        figs.forEach(f=>{
+          const span=Math.max(1,Math.ceil(f.offsetHeight));
+          let c=fresh||f.dataset.col==null?h.indexOf(Math.min(...h)):+f.dataset.col;
+          f.dataset.col=c;
+          f.style.gridColumn=c+1;
+          f.style.gridRow=(h[c]+1)+" / span "+span;
+          h[c]+=span;
+        });
+      };
+      mason=new ResizeObserver(()=>{ if(!queued){ queued=true; requestAnimationFrame(lay); } });
+      figs.forEach(f=>mason.observe(f)); mason.observe(grid);
     }
   }
   paint(document);

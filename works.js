@@ -1002,6 +1002,21 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "x lucky lim",
+   "desc": "",
+   "img": "assets/work/campaign/2026_wkndrs_x_lucky_lim/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_lucky_lim/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_lucky_lim/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "x e.t",
    "desc": "wkndrs x e.t lookbook\n기획, 가공",
    "img": "assets/work/campaign/2026_wkndrs_x_et/01.jpg",
@@ -1044,6 +1059,111 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "x champion",
+   "desc": "",
+   "img": "assets/work/campaign/2026_wkndrs_x_champion/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/04.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/05.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/06.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/07.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/08.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/09.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/10.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/11.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/12.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/13.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_champion/14.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "x casper & hot stuff",
+   "desc": "",
+   "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/04.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/05.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/06.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/07.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/08.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/09.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/10.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/11.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/12.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/13.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/14.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/15.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "ai lookbook (contents)",
    "desc": "",
    "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/01.jpg",
@@ -1065,6 +1185,36 @@ const WORKS = {
     },
     {
      "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/06.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "x smurfs",
+   "desc": "",
+   "img": "assets/work/campaign/2025_wkndrs_x_smurfs/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/04.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/05.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/06.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_x_smurfs/07.jpg"
     }
    ]
   },
