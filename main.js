@@ -289,8 +289,12 @@ const watcher=new IntersectionObserver(list=>list.forEach(({target:v,isIntersect
   v.pause();
   if(!v.muted){ v.muted=true; const s=v.parentElement.querySelector(".snd"); s.textContent="♪ sound off"; s.setAttribute("aria-pressed","false"); }
 }),{threshold:.25});
+/* 핀터레스트식: 줄 높이를 1px로 잘게 쪼개고, 작업마다 실제 높이만큼 줄을 차지하게 함.
+   이미지가 늦게 뜨거나 설명을 펼쳐도 높이를 다시 재서 맞춤 */
+let mason=null;
 function show(){
   watcher.disconnect();
+  if(mason){ mason.disconnect(); mason=null; }
   closeViewer();
   year.hidden=true; six.setAttribute("aria-expanded","false");
   const d=FOLDERS.find(f=>"#"+f.name===location.hash);
@@ -351,6 +355,8 @@ function show(){
     });
     folder.append(el("h1","c",d.name),grid); window.scrollTo(0,0);
     grid.querySelectorAll("video").forEach(v=>watcher.observe(v));
+    mason=new ResizeObserver(list=>list.forEach(({target:f})=>{ f.style.gridRowEnd="span "+Math.max(1,Math.ceil(f.offsetHeight)); }));
+    grid.querySelectorAll("figure").forEach(f=>mason.observe(f));
   }
   paint(document);
 }

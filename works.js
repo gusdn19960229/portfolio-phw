@@ -989,6 +989,24 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "sale ad",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_sale_ad/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_sale_ad/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_sale_ad/02.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_sale_ad/03.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "japan mall open",
    "desc": "*ai credit",
    "img": "assets/work/graphic/2026_wkndrs_japan_mall_open/01.jpg",
@@ -1004,10 +1022,77 @@ const WORKS = {
   {
    "year": "2025",
    "company": "wkndrs",
+   "title": "holiday",
+   "desc": "",
+   "img": "assets/work/graphic/2025_wkndrs_z_5_holiday/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2025_wkndrs_z_5_holiday/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "blackfriday",
+   "desc": "",
+   "video": "assets/work/graphic/2025_wkndrs_z_4_blackfriday/01.mp4",
+   "silent": true
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "sale",
+   "desc": "",
+   "video": "assets/work/graphic/2025_wkndrs_z_3_long_weekend_sale/01.mp4",
+   "silent": true
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
    "title": "delivery notice",
    "desc": "*ai credit",
    "video": "assets/work/graphic/2025_wkndrs_delivery_notice/01.mp4",
    "silent": true
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "pop-up poster",
+   "desc": "",
+   "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/02.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/03.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/04.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/05.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "sale",
+   "desc": "",
+   "img": "assets/work/graphic/2025_wkndrs_a_1_spring_sale/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_1_spring_sale/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2025_wkndrs_a_1_spring_sale/02.jpg"
+    }
+   ]
   },
   {
    "year": "2024",
