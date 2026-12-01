@@ -1674,6 +1674,99 @@ const WORKS = {
  ],
  "space": [
   {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "gwaxng heights exchange pop-up",
+   "desc": "",
+   "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/02.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/03.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "e.t. movieland pop-up",
+   "desc": "",
+   "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/02.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/03.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/04.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "spring lotte world mall pop-up",
+   "desc": "",
+   "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/02.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/03.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/04.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/05.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/06.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/07.jpg"
+    },
+    {
+     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/08.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "kellogg's krackerhouse pop-up",
+   "desc": "",
+   "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/02.jpg"
+    },
+    {
+     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/03.jpg"
+    },
+    {
+     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/04.jpg"
+    }
+   ]
+  },
+  {
    "year": "2023",
    "company": "lmc",
    "title": "puma pop up",
