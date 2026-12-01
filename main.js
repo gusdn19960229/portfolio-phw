@@ -310,6 +310,8 @@ function show(){
   }
   else if(d){
     const grid=el("div","grid");
+    const even=d.name==="apparel";   /* apparel 은 상품컷 비율이 같아서 줄을 반듯하게 맞춘 예전 그리드 */
+    if(even) grid.classList.add("even");
     d.works.forEach((w,i)=>{
       const fig=el("figure"); let media;
       if(w.video){ media=el("video"); media.muted=media.loop=media.playsInline=true; media.preload="metadata"; media.src=w.video+"#t=0.001";   /* 첫 장면을 미리 보여줌 */ media.setAttribute("aria-label",w.title); }
@@ -355,8 +357,10 @@ function show(){
     });
     folder.append(el("h1","c",d.name),grid); window.scrollTo(0,0);
     grid.querySelectorAll("video").forEach(v=>watcher.observe(v));
-    mason=new ResizeObserver(list=>list.forEach(({target:f})=>{ f.style.gridRowEnd="span "+Math.max(1,Math.ceil(f.offsetHeight)); }));
-    grid.querySelectorAll("figure").forEach(f=>mason.observe(f));
+    if(!even){
+      mason=new ResizeObserver(list=>list.forEach(({target:f})=>{ f.style.gridRowEnd="span "+Math.max(1,Math.ceil(f.offsetHeight)); }));
+      grid.querySelectorAll("figure").forEach(f=>mason.observe(f));
+    }
   }
   paint(document);
 }

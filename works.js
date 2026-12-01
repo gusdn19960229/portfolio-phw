@@ -883,6 +883,24 @@ const WORKS = {
  "archive": [
   {
    "img": "assets/work/archive/2026_company_title01/01.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/01.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/02.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/03.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/04.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/05.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/06.jpg"
   }
  ],
  "campaign": [
@@ -935,6 +953,45 @@ const WORKS = {
    ]
   },
   {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "x e.t contents",
+   "desc": "",
+   "img": "assets/work/campaign/2026_wkndrs_x_es_et_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2026_wkndrs_x_es_et_contents/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "ai lookbook (contents)",
+   "desc": "",
+   "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/04.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/05.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/06.jpg"
+    }
+   ]
+  },
+  {
    "year": "2025",
    "company": "wkndrs",
    "title": "olga ad",
@@ -951,6 +1008,54 @@ const WORKS = {
     },
     {
      "img": "assets/work/campaign/2025_wkndrs_olga_ad/03.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "ai lookbook (ad)",
+   "desc": "",
+   "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/04.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/05.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "ai lookbook (fall ad)",
+   "desc": "",
+   "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/04.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/05.jpg"
     }
    ]
   },
