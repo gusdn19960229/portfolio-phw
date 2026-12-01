@@ -919,9 +919,6 @@ const WORKS = {
   },
   {
    "img": "assets/work/archive/2026_wkndrs/06.jpg"
-  },
-  {
-   "img": "assets/work/archive/2026_wkndrs/07.jpg"
   }
  ],
  "campaign": [
