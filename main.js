@@ -358,14 +358,15 @@ function show(){
     folder.append(el("h1","c",d.name),grid); window.scrollTo(0,0);
     grid.querySelectorAll("video").forEach(v=>watcher.observe(v));
     if(!even){
-      /* 작업마다 들어갈 줄(세로 칸)을 한 번 정하면 고정. 설명을 펼치면 같은 줄의 아래 작업만 밀려 내려감
-         (화면 폭이 바뀌어 줄 개수가 달라질 때만 다시 배치) */
+      /* 평소에는 사진 높이에 맞춰 가장 짧은 줄부터 채워 균형을 맞춤.
+         설명을 펼친 뒤로는 각 작업의 줄을 고정해서 같은 줄의 아래 작업만 밀려 내려감 */
       const figs=[...grid.querySelectorAll("figure")];
-      let cols=0, queued=false;
+      let cols=0, queued=false, hold=false;   /* hold: 설명을 펼친 뒤로는 줄 고정 */
+      grid.addEventListener("click",e=>{ if(e.target.closest("button.cap"))hold=true; });
       const lay=()=>{
         queued=false;
         const n=getComputedStyle(grid).gridTemplateColumns.split(" ").length;
-        const fresh=n!==cols; cols=n;
+        const fresh=n!==cols||!hold; cols=n;   /* 사진이 다 뜨기 전·창 크기 바뀔 때는 매번 가장 짧은 줄로 다시 채움 */
         const h=new Array(n).fill(0);
         figs.forEach(f=>{
           const span=Math.max(1,Math.ceil(f.offsetHeight));
