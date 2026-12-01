@@ -6,7 +6,7 @@ const FOLDERS = [
   { name:"apparel",  fish:"assets/fish/apparel.gif",  width:120, faces:"right", trim:4 },
   { name:"campaign", fish:"assets/fish/campaign.gif", width:105, faces:"left" , trim:1 },
   { name:"video",    fish:"assets/fish/video.gif",    width:96,  faces:"left" , trim:0 },
-  { name:"space",    fish:"assets/fish/space.gif",    width:120, faces:"left" , trim:16 },
+  { name:"offline",  fish:"assets/fish/offline.gif",    width:120, faces:"left" , trim:16 },
   { name:"archive",  fish:"assets/fish/archive.gif",  width:120, faces:"right", trim:5 }
 ].map(f => ({ ...f, works: WORKS[f.name] || [] }));
 

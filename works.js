@@ -1713,6 +1713,102 @@ const WORKS = {
    ]
   },
   {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "winter contents",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_winter_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_winter_contents/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "time sale",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_time_sale/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_time_sale/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "outer & acc campaign",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_outer_acc_campaign/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_outer_acc_campaign/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "lookbook contents",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_lookbook_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_lookbook_contents/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "gym sack contents",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_gym_sack_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_gym_sack_contents/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "epp pop-up",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_epp_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_epp_pop-up/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "down parka contents",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_down_parka_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_down_parka_contents/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "deck contents",
+   "desc": "",
+   "img": "assets/work/graphic/2023_girlskateboards_deck_contents/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2023_girlskateboards_deck_contents/01.jpg"
+    }
+   ]
+  },
+  {
    "year": "2022",
    "company": "lmc",
    "title": "season off",
@@ -1761,22 +1857,22 @@ const WORKS = {
    ]
   }
  ],
- "space": [
+ "offline": [
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "gwaxng heights exchange pop-up",
    "desc": "",
-   "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg",
+   "img": "assets/work/offline/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg",
    "slides": [
     {
-     "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg"
+     "img": "assets/work/offline/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/02.jpg"
+     "img": "assets/work/offline/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/02.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/03.jpg"
+     "img": "assets/work/offline/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/03.jpg"
     }
    ]
   },
@@ -1785,19 +1881,19 @@ const WORKS = {
    "company": "wkndrs",
    "title": "e.t. movieland pop-up",
    "desc": "",
-   "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/01.jpg",
+   "img": "assets/work/offline/2026_wkndrs_x_et_movieland_pop-up/01.jpg",
    "slides": [
     {
-     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/01.jpg"
+     "img": "assets/work/offline/2026_wkndrs_x_et_movieland_pop-up/01.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/02.jpg"
+     "img": "assets/work/offline/2026_wkndrs_x_et_movieland_pop-up/02.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/03.jpg"
+     "img": "assets/work/offline/2026_wkndrs_x_et_movieland_pop-up/03.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_x_et_movieland_pop-up/04.jpg"
+     "img": "assets/work/offline/2026_wkndrs_x_et_movieland_pop-up/04.jpg"
     }
    ]
   },
@@ -1806,31 +1902,31 @@ const WORKS = {
    "company": "wkndrs",
    "title": "spring lotte world mall pop-up",
    "desc": "",
-   "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg",
+   "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg",
    "slides": [
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/02.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/02.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/03.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/03.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/04.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/04.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/05.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/05.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/06.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/06.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/07.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/07.jpg"
     },
     {
-     "img": "assets/work/space/2026_wkndrs_spring_lotte_world_mall_pop-up/08.jpg"
+     "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/08.jpg"
     }
    ]
   },
@@ -1839,19 +1935,19 @@ const WORKS = {
    "company": "wkndrs",
    "title": "kellogg's krackerhouse pop-up",
    "desc": "",
-   "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg",
+   "img": "assets/work/offline/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg",
    "slides": [
     {
-     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg"
+     "img": "assets/work/offline/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg"
     },
     {
-     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/02.jpg"
+     "img": "assets/work/offline/2025_wkndrs_kelloggs_krackerhouse_pop-up/02.jpg"
     },
     {
-     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/03.jpg"
+     "img": "assets/work/offline/2025_wkndrs_kelloggs_krackerhouse_pop-up/03.jpg"
     },
     {
-     "img": "assets/work/space/2025_wkndrs_kelloggs_krackerhouse_pop-up/04.jpg"
+     "img": "assets/work/offline/2025_wkndrs_kelloggs_krackerhouse_pop-up/04.jpg"
     }
    ]
   },
@@ -1860,19 +1956,43 @@ const WORKS = {
    "company": "lmc",
    "title": "puma pop up",
    "desc": "x puma 팝업\n오프라인 디자인물 제작 (시트지, 지류)",
-   "img": "assets/work/space/2023_lmc_puma_pop_up/01.jpg",
+   "img": "assets/work/offline/2023_lmc_puma_pop_up/01.jpg",
    "slides": [
     {
-     "img": "assets/work/space/2023_lmc_puma_pop_up/01.jpg"
+     "img": "assets/work/offline/2023_lmc_puma_pop_up/01.jpg"
     },
     {
-     "img": "assets/work/space/2023_lmc_puma_pop_up/02.jpg"
+     "img": "assets/work/offline/2023_lmc_puma_pop_up/02.jpg"
     },
     {
-     "img": "assets/work/space/2023_lmc_puma_pop_up/03.jpg"
+     "img": "assets/work/offline/2023_lmc_puma_pop_up/03.jpg"
     },
     {
-     "img": "assets/work/space/2023_lmc_puma_pop_up/04.jpg"
+     "img": "assets/work/offline/2023_lmc_puma_pop_up/04.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "company": "girlskateboards",
+   "title": "epp pop-up",
+   "desc": "",
+   "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/02.jpg"
+    },
+    {
+     "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/03.jpg"
+    },
+    {
+     "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/04.jpg"
+    },
+    {
+     "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/05.jpg"
     }
    ]
   }
