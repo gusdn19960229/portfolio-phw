@@ -2215,28 +2215,28 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "release video",
-   "desc": "wkndrs x krackerhouse 콜라보 발매 티징 영상\n촬영, 편집, 음악",
+   "desc": "wkndrs x krackerhouse 콜라보 발매 티징\n촬영, 편집, 음악",
    "video": "assets/work/video/2026_wkndrs_tsss.mp4"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "teaser bgm",
-   "desc": "wkndrs x champion 콜라보 티징 영상\n음악",
+   "desc": "wkndrs x champion 콜라보 티징\n음악",
    "video": "assets/work/video/2026_wkndrs_collab_teaser.mp4"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "blackfriday",
-   "desc": "wkndrs 블랙 프라이데이 마케팅 비디오\n기획, 편집, 음악 (*ai credit)",
+   "desc": "wkndrs 블랙 프라이데이 마케팅\n기획, 제작 (*ai credit), 음악",
    "video": "assets/work/video/2026_wkndrs_blackfriday.mp4"
   },
   {
    "year": "2025",
    "company": "wkndrs",
    "title": "season teaser",
-   "desc": "wkndrs FW25 시즌 발매 티징 영상\n편집",
+   "desc": "wkndrs FW25 시즌 발매 티징\n편집",
    "video": "assets/work/video/2025_wkndrs_season_teaser.mp4"
   },
   {
@@ -2250,14 +2250,14 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "metro lucky box",
-   "desc": "lmc 지하철 드롭 이벤트 마케팅 비디오\n기획, 촬영, 편집",
+   "desc": "lmc 지하철 드롭 이벤트 마케팅\n기획, 촬영, 편집",
    "video": "assets/work/video/2024_LMC_METRO_LUCKY_BOX.mp4"
   },
   {
    "year": "2023",
    "company": "lmc",
    "title": "puma custom",
-   "desc": "lmc x puma 콜라보 상품 마케팅 비디오\n기획, 편집",
+   "desc": "lmc x puma 콜라보 상품 마케팅\n기획, 편집",
    "video": "assets/work/video/2023_LMCxPUMA_VTG.mp4"
   }
  ]
