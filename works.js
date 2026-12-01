@@ -882,6 +882,24 @@ const WORKS = {
  ],
  "archive": [
   {
+   "img": "assets/work/archive/2024_lmc/01.jpg"
+  },
+  {
+   "img": "assets/work/archive/2024_lmc/02.jpg"
+  },
+  {
+   "img": "assets/work/archive/2024_lmc/03.jpg"
+  },
+  {
+   "img": "assets/work/archive/2024_lmc/04.jpg"
+  },
+  {
+   "img": "assets/work/archive/2024_lmc/05.jpg"
+  },
+  {
+   "img": "assets/work/archive/2024_lmc/06.jpg"
+  },
+  {
    "img": "assets/work/archive/2026_company_title01/01.jpg"
   },
   {
@@ -901,6 +919,9 @@ const WORKS = {
   },
   {
    "img": "assets/work/archive/2026_wkndrs/06.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/07.jpg"
   }
  ],
  "campaign": [
@@ -1058,6 +1079,56 @@ const WORKS = {
      "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/05.jpg"
     }
    ]
+  },
+  {
+   "year": "2024",
+   "company": "lmc",
+   "title": "x helinox",
+   "desc": "",
+   "img": "assets/work/campaign/2024_lmc_x_helinox/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2024_lmc_x_helinox/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2024_lmc_x_helinox/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2024_lmc_x_helinox/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2024_lmc_x_helinox/04.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "company": "lmc",
+   "title": "x be@rbrick",
+   "desc": "",
+   "img": "assets/work/campaign/2024_lmc_x_bearbrick/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/campaign/2024_lmc_x_bearbrick/01.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2024_lmc_x_bearbrick/02.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2024_lmc_x_bearbrick/03.jpg"
+    },
+    {
+     "img": "assets/work/campaign/2024_lmc_x_bearbrick/04.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "company": "lmc",
+   "title": "holiday contents",
+   "desc": "",
+   "video": "assets/work/campaign/2024_lmc_holiday_contents/01.mp4",
+   "silent": true
   },
   {
    "year": "2023",
@@ -1401,6 +1472,27 @@ const WORKS = {
     },
     {
      "img": "assets/work/graphic/2025_wkndrs_a_1_spring_sale/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "company": "lmc",
+   "title": "x puma package design",
+   "desc": "",
+   "img": "assets/work/graphic/2024_lmc_x_puma_package_design/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2024_lmc_x_puma_package_design/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2024_lmc_x_puma_package_design/02.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2024_lmc_x_puma_package_design/03.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2024_lmc_x_puma_package_design/04.jpg"
     }
    ]
   },
