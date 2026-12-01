@@ -29,11 +29,12 @@ const works = {};
 
 for (const dir of readdirSync(root + "assets/work", { withFileTypes: true }).filter(d => d.isDirectory())) {
   const base = `assets/work/${dir.name}/`;
-  /* archive 는 사진 더미: 안에 있는 모든 사진·영상이 낱장 하나씩 (파일명·하위폴더 상관없음) */
+  /* archive 는 사진 더미: 안에 있는 모든 사진·영상이 낱장 하나씩 (파일명·하위폴더 상관없음)
+     archive/old/ 안의 옛날 작업은 old 표시 → 더미 맨 밑에 깔림 */
   if (dir.name === "archive") {
     const walk = path => readdirSync(root + path, { withFileTypes: true }).filter(e => !e.name.startsWith("."))
       .sort((a, b) => nfc(a.name).localeCompare(nfc(b.name), "en", { numeric: true }))
-      .flatMap(e => e.isDirectory() ? walk(path + e.name + "/") : isMedia(e.name) ? [{ [kind(e.name)]: url(path + e.name) }] : []);
+      .flatMap(e => e.isDirectory() ? walk(path + e.name + "/") : isMedia(e.name) ? [{ [kind(e.name)]: url(path + e.name), ...(path.startsWith(base + "old/") && { old: true }) }] : []);
     works[dir.name] = walk(base);
     continue;
   }

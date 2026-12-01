@@ -919,6 +919,65 @@ const WORKS = {
   },
   {
    "img": "assets/work/archive/2026_wkndrs/06.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/07.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/08.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/09.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/10.jpg"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/11.jpg"
+  },
+  {
+   "img": "assets/work/archive/old/01.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/02.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/03.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/04.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/05.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/06.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/07.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/08.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/09.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/10.jpg",
+   "old": true
+  },
+  {
+   "img": "assets/work/archive/old/11.jpg",
+   "old": true
   }
  ],
  "campaign": [

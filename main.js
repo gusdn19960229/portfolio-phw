@@ -165,7 +165,7 @@ function pile(items){
   const base=Math.max(80,Math.min(176,Math.min(innerWidth,innerHeight)*.256*Math.min(1,Math.pow(14/Math.max(n,1),.25))));
   /* 한곳에 몰리지 않게 칸을 나눠 한 장씩 놓고, 칸 안에서 크게 흩트림 */
   const cols=Math.max(1,Math.round(Math.sqrt(n*innerWidth/innerHeight))), rows=Math.ceil(n/cols);
-  const order=items.map((w,i)=>[Math.random(),w,i]).sort((a,b)=>a[0]-b[0]);
+  const order=items.map((w,i)=>[(w.old?0:1)+Math.random()*.9,w,i]).sort((a,b)=>a[0]-b[0]);   /* 옛날 작업(old)은 항상 맨 밑에 */
   const cells=order.map((o,i)=>i).sort(()=>Math.random()-.5);
   let top=n;
   order.forEach(([,w,id],z)=>{
