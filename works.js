@@ -4,7 +4,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_fw26/01.webp",
    "slides": [
     {
@@ -25,7 +25,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_fw26/01.webp",
    "slides": [
     {
@@ -43,7 +43,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_fw26/01.webp",
    "slides": [
     {
@@ -61,7 +61,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_fw26/01.jpg",
    "slides": [
     {
@@ -79,7 +79,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -100,7 +100,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "전사 그래픽 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -118,7 +118,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "멀티컬러 카모 패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -133,7 +133,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -148,7 +148,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "포켓 부분 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -166,7 +166,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_0_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -187,7 +187,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw26",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzzz_0_0_0_0_0_0_0_0_0_0_fw26/01.webp",
    "slides": [
     {
@@ -205,7 +205,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "라벨 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_zzzz_ss26/01.jpg",
    "slides": [
     {
@@ -223,7 +223,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "브랜드 대표 로고 심볼 개발",
    "img": "assets/work/apparel/2025_wkndrs_z_z_ss26/01.jpg",
    "slides": [
     {
@@ -247,7 +247,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "뼈 모양 타이포그래피, 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_z_0_ss26/01.webp",
    "slides": [
     {
@@ -271,7 +271,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_z_0_0_ss26/01.jpg",
    "slides": [
     {
@@ -289,7 +289,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_z_0_0_0_ss26/01.jpg",
    "slides": [
     {
@@ -307,7 +307,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "콜라주 패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_z_0_0_0_0_ss26/01.jpg",
    "slides": [
     {
@@ -325,7 +325,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_z_0_0_0_0_0_ss26/01.jpg",
    "slides": [
     {
@@ -343,7 +343,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26 koinseoul",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_ss26_koinseoul/01.jpg",
    "slides": [
     {
@@ -361,7 +361,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26 koinseoul",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_m_ss26_koinseoul/01.webp",
    "slides": [
     {
@@ -382,7 +382,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26 koinseoul",
-   "desc": "",
+   "desc": "메인 아트워크, 라벨 디자인",
    "img": "assets/work/apparel/2025_wkndrs_z_a_ss26_koinseoul/01.webp",
    "slides": [
     {
@@ -400,7 +400,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "라벨 디자인",
    "img": "assets/work/apparel/2025_wkndrs_y_ss26/01.webp",
    "slides": [
     {
@@ -421,7 +421,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_y_a_ss26/01.webp",
    "slides": [
     {
@@ -439,7 +439,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_y_0_ss26/01.webp",
    "slides": [
     {
@@ -463,7 +463,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_y_0_0_ss26/01.jpg",
    "slides": [
     {
@@ -481,7 +481,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss26",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_y_0_0_0_ss26/01.webp",
    "slides": [
     {
@@ -502,7 +502,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_x_fw25/01.webp",
    "slides": [
     {
@@ -523,7 +523,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_w_fw25/01.webp",
    "slides": [
     {
@@ -541,7 +541,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_v_fw25/01.webp",
    "slides": [
     {
@@ -562,7 +562,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_u_fw25/01.webp",
    "slides": [
     {
@@ -580,7 +580,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_fw25/01.webp",
    "slides": [
     {
@@ -598,7 +598,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_b_fw25/01.webp",
    "slides": [
     {
@@ -625,7 +625,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "콜라주 패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_a_z_fw25/01.webp",
    "slides": [
     {
@@ -649,7 +649,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_a_m_fw25/01.webp",
    "slides": [
     {
@@ -670,7 +670,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_a_j_fw25/01.webp",
    "slides": [
     {
@@ -688,7 +688,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25 olga",
-   "desc": "",
+   "desc": "패턴 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_a_fw25_olga/01.webp",
    "slides": [
     {
@@ -715,7 +715,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25 olga",
-   "desc": "",
+   "desc": "메인 아트워크 디자인 (아티스트 그래픽 기반)",
    "img": "assets/work/apparel/2025_wkndrs_t_0_fw25_olga/01.webp",
    "slides": [
     {
@@ -736,7 +736,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25 kelloggs",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_0_0_fw25_kelloggs/01.webp",
    "slides": [
     {
@@ -754,7 +754,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25 kelloggs",
-   "desc": "",
+   "desc": "라벨 디자인",
    "img": "assets/work/apparel/2025_wkndrs_t_0_0_0_fw25_kelloggs/01.webp",
    "slides": [
     {
@@ -778,7 +778,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "fw25 kelloggs",
-   "desc": "",
+   "desc": "메인 아트워크 디자인 (기존 소스 활용)",
    "img": "assets/work/apparel/2025_wkndrs_t_0_0_0_0_fw25_kelloggs/01.webp",
    "slides": [
     {
@@ -799,7 +799,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_ss25/01.webp",
    "slides": [
     {
@@ -817,7 +817,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ss25",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2025_wkndrs_a_ss25/01.jpg",
    "slides": [
     {
@@ -835,7 +835,7 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "newera world tee",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2024_lmc_newera_world_tee/01.jpg",
    "slides": [
     {
@@ -859,7 +859,7 @@ const WORKS = {
    "year": "2023",
    "company": "lmc",
    "title": "hahaha",
-   "desc": "",
+   "desc": "메인 아트워크 디자인",
    "img": "assets/work/apparel/2023_lmc_hahaha/01.jpg",
    "slides": [
     {
@@ -900,9 +900,6 @@ const WORKS = {
    "img": "assets/work/archive/2024_lmc/06.jpg"
   },
   {
-   "img": "assets/work/archive/2026_company_title01/01.jpg"
-  },
-  {
    "img": "assets/work/archive/2026_wkndrs/01.jpg"
   },
   {
@@ -936,7 +933,7 @@ const WORKS = {
    "img": "assets/work/archive/2026_wkndrs/11.jpg"
   },
   {
-   "img": "assets/work/archive/old/01.jpg",
+   "img": "assets/work/archive/old/01.png",
    "old": true
   },
   {
@@ -976,7 +973,7 @@ const WORKS = {
    "old": true
   },
   {
-   "img": "assets/work/archive/old/11.jpg",
+   "img": "assets/work/archive/old/11.png",
    "old": true
   }
  ],
@@ -985,7 +982,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "gwaxng teaser",
-   "desc": "기획, 촬영, edit",
+   "desc": "기획, 촬영, 편집",
    "img": "assets/work/campaign/2026_wkndrs_z_gwaxng_teaser/01.jpg",
    "slides": [
     {
@@ -1003,7 +1000,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "x lucky lim",
-   "desc": "",
+   "desc": "기획, 편집",
    "img": "assets/work/campaign/2026_wkndrs_x_lucky_lim/01.jpg",
    "slides": [
     {
@@ -1018,7 +1015,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "x e.t",
-   "desc": "wkndrs x e.t lookbook\n기획, 가공",
+   "desc": "기획, 편집",
    "img": "assets/work/campaign/2026_wkndrs_x_et/01.jpg",
    "slides": [
     {
@@ -1048,7 +1045,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "x e.t contents",
-   "desc": "",
+   "desc": "기획, 제작 (*ai credit)",
    "img": "assets/work/campaign/2026_wkndrs_x_es_et_contents/01.jpg",
    "slides": [
     {
@@ -1060,7 +1057,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "x champion",
-   "desc": "",
+   "desc": "기획, 편집",
    "img": "assets/work/campaign/2026_wkndrs_x_champion/01.jpg",
    "slides": [
     {
@@ -1111,7 +1108,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "x casper & hot stuff",
-   "desc": "",
+   "desc": "기획, 편집",
    "img": "assets/work/campaign/2026_wkndrs_x_casper_hot_stuff/01.jpg",
    "slides": [
     {
@@ -1165,7 +1162,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "ai lookbook (contents)",
-   "desc": "",
+   "desc": "기획, 제작 (*ai credit)",
    "img": "assets/work/campaign/2026_wkndrs_ai_lookbook_contents/01.jpg",
    "slides": [
     {
@@ -1192,7 +1189,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "x smurfs",
-   "desc": "",
+   "desc": "편집",
    "img": "assets/work/campaign/2025_wkndrs_x_smurfs/01.jpg",
    "slides": [
     {
@@ -1222,7 +1219,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "olga ad",
-   "desc": "*ai credit",
+   "desc": "기획, 제작 (*ai credit)",
    "video": "assets/work/campaign/2025_wkndrs_olga_ad/01.mp4",
    "silent": true,
    "slides": [
@@ -1242,7 +1239,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ai lookbook (ad)",
-   "desc": "",
+   "desc": "기획, 제작 (*ai credit)",
    "img": "assets/work/campaign/2025_wkndrs_ai_lookbook/01.jpg",
    "slides": [
     {
@@ -1266,7 +1263,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "ai lookbook (fall ad)",
-   "desc": "",
+   "desc": "기획, 제작 (*ai credit)",
    "img": "assets/work/campaign/2025_wkndrs_ai_fall_lookbook/01.jpg",
    "slides": [
     {
@@ -1290,7 +1287,7 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "x helinox",
-   "desc": "",
+   "desc": "소품, 연출",
    "img": "assets/work/campaign/2024_lmc_x_helinox/01.jpg",
    "slides": [
     {
@@ -1311,7 +1308,7 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "x be@rbrick",
-   "desc": "",
+   "desc": "소품, 연출",
    "img": "assets/work/campaign/2024_lmc_x_bearbrick/01.jpg",
    "slides": [
     {
@@ -1332,7 +1329,7 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "holiday contents",
-   "desc": "",
+   "desc": "기획, 제작",
    "video": "assets/work/campaign/2024_lmc_holiday_contents/01.mp4",
    "silent": true
   },
@@ -1340,7 +1337,7 @@ const WORKS = {
    "year": "2023",
    "company": "lmc",
    "title": "x puma",
-   "desc": "lmc x puma lookbook\n소품, 세트 디자인",
+   "desc": "소품, 연출",
    "img": "assets/work/campaign/2023_lmc_x_puma/01.jpg",
    "slides": [
     {
@@ -1463,7 +1460,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "summer black friday",
-   "desc": "",
+   "desc": "*ai credit",
    "img": "assets/work/graphic/2026_wkndrs_l_summer_black_friday/01.jpg",
    "slides": [
     {
@@ -1750,7 +1747,7 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "g-shock",
-   "desc": "",
+   "desc": "시계, 패키지, 소품 디자인",
    "img": "assets/work/graphic/2024_lmc_g-shock/01.jpg",
    "slides": [
     {
@@ -2071,7 +2068,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "gwaxng heights exchange pop-up",
-   "desc": "",
+   "desc": "월 그래픽, POP, 인쇄물 디자인",
    "img": "assets/work/offline/2026_wkndrs_z_gwaxng_heights_exchange_pop-up/01.jpg",
    "slides": [
     {
@@ -2089,7 +2086,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "e.t. movieland pop-up",
-   "desc": "",
+   "desc": "소품 디자인",
    "img": "assets/work/offline/2026_wkndrs_x_et_movieland_pop-up/01.jpg",
    "slides": [
     {
@@ -2110,7 +2107,7 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "spring lotte world mall pop-up",
-   "desc": "",
+   "desc": "월 그래픽, POP, 인쇄물, 소품 디자인",
    "img": "assets/work/offline/2026_wkndrs_spring_lotte_world_mall_pop-up/01.jpg",
    "slides": [
     {
@@ -2143,7 +2140,7 @@ const WORKS = {
    "year": "2025",
    "company": "wkndrs",
    "title": "kellogg's krackerhouse pop-up",
-   "desc": "",
+   "desc": "월 그래픽, POP, 인쇄물, 소품 디자인",
    "img": "assets/work/offline/2025_wkndrs_kelloggs_krackerhouse_pop-up/01.jpg",
    "slides": [
     {
@@ -2163,8 +2160,8 @@ const WORKS = {
   {
    "year": "2023",
    "company": "lmc",
-   "title": "puma pop up",
-   "desc": "x puma 팝업\n오프라인 디자인물 제작 (시트지, 지류)",
+   "title": "puma pop-up",
+   "desc": "월 그래픽, POP, 인쇄물 디자인",
    "img": "assets/work/offline/2023_lmc_puma_pop_up/01.jpg",
    "slides": [
     {
@@ -2185,7 +2182,7 @@ const WORKS = {
    "year": "2023",
    "company": "girlskateboards",
    "title": "epp pop-up",
-   "desc": "",
+   "desc": "월 그래픽, POP, 지류 디자인",
    "img": "assets/work/offline/2023_girlskateboards_epp_pop-up/01.jpg",
    "slides": [
     {
@@ -2211,35 +2208,35 @@ const WORKS = {
    "year": "2026",
    "company": "wkndrs",
    "title": "fw26 teaser",
-   "desc": "edit, music",
+   "desc": "편집, 음악",
    "video": "assets/work/video/2026_wkndrs_z_fw26_teaser.mp4"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "release video",
-   "desc": "wkndrs x krackerhouse 콜라보발매 티징 영상\nshooting, edit, music",
+   "desc": "wkndrs x krackerhouse 콜라보 발매 티징 영상\n촬영, 편집, 음악",
    "video": "assets/work/video/2026_wkndrs_tsss.mp4"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "teaser bgm",
-   "desc": "wkndrs x champion 콜라보 티징 영상\nmusic",
+   "desc": "wkndrs x champion 콜라보 티징 영상\n음악",
    "video": "assets/work/video/2026_wkndrs_collab_teaser.mp4"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "blackfriday",
-   "desc": "위캔더스 블랙프라이데이 마케팅비디오 *ai credit\nconcept, edit, music",
+   "desc": "wkndrs 블랙 프라이데이 마케팅 비디오\n기획, 편집, 음악 (*ai credit)",
    "video": "assets/work/video/2026_wkndrs_blackfriday.mp4"
   },
   {
    "year": "2025",
    "company": "wkndrs",
    "title": "season teaser",
-   "desc": "wkndrs FW25 시즌발매 티징 영상\nedit",
+   "desc": "wkndrs FW25 시즌 발매 티징 영상\n편집",
    "video": "assets/work/video/2025_wkndrs_season_teaser.mp4"
   },
   {
@@ -2253,14 +2250,14 @@ const WORKS = {
    "year": "2024",
    "company": "lmc",
    "title": "metro lucky box",
-   "desc": "lmc 지하철 드롭 이벤트 마케팅비디오\nconcept, shooting, edit",
+   "desc": "lmc 지하철 드롭 이벤트 마케팅 비디오\n기획, 촬영, 편집",
    "video": "assets/work/video/2024_LMC_METRO_LUCKY_BOX.mp4"
   },
   {
    "year": "2023",
    "company": "lmc",
    "title": "puma custom",
-   "desc": "lmc x puma 콜라보상품 마케팅비디오\nconcept, edit",
+   "desc": "lmc x puma 콜라보 상품 마케팅 비디오\n기획, 편집",
    "video": "assets/work/video/2023_LMCxPUMA_VTG.mp4"
   }
  ]
