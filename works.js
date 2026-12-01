@@ -989,6 +989,38 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "black friday",
+   "desc": "",
+   "video": "assets/work/graphic/2026_wkndrs_zz_black_friday/01.mp4",
+   "silent": true,
+   "slides": [
+    {
+     "video": "assets/work/graphic/2026_wkndrs_zz_black_friday/01.mp4",
+     "silent": true
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_zz_black_friday/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "goodbye sale",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_z_goodbye_sale/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_z_goodbye_sale/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_z_goodbye_sale/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "sale ad",
    "desc": "",
    "img": "assets/work/graphic/2026_wkndrs_sale_ad/01.jpg",
@@ -1007,6 +1039,18 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "summer black friday",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_l_summer_black_friday/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_l_summer_black_friday/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "japan mall open",
    "desc": "*ai credit",
    "img": "assets/work/graphic/2026_wkndrs_japan_mall_open/01.jpg",
@@ -1016,6 +1060,37 @@ const WORKS = {
     },
     {
      "img": "assets/work/graphic/2026_wkndrs_japan_mall_open/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "ajobyajo pop-up",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_a_pop-up_poster/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_a_pop-up_poster/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_a_pop-up_poster/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "archive sale",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_0_archive_sale/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_0_archive_sale/01.jpg"
+    },
+    {
+     "video": "assets/work/graphic/2026_wkndrs_0_archive_sale/02.mp4",
+     "silent": true
     }
    ]
   },
@@ -1042,10 +1117,27 @@ const WORKS = {
   {
    "year": "2025",
    "company": "wkndrs",
-   "title": "sale",
+   "title": "long weekend sale",
    "desc": "",
    "video": "assets/work/graphic/2025_wkndrs_z_3_long_weekend_sale/01.mp4",
    "silent": true
+  },
+  {
+   "year": "2025",
+   "company": "wkndrs",
+   "title": "warehouse sale",
+   "desc": "",
+   "video": "assets/work/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4",
+   "silent": true,
+   "slides": [
+    {
+     "video": "assets/work/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4",
+     "silent": true
+    },
+    {
+     "img": "assets/work/graphic/2025_wkndrs_z_2_warehouse_sale/02.jpg"
+    }
+   ]
   },
   {
    "year": "2025",
@@ -1058,7 +1150,7 @@ const WORKS = {
   {
    "year": "2025",
    "company": "wkndrs",
-   "title": "pop-up poster",
+   "title": "luft pop-up",
    "desc": "",
    "img": "assets/work/graphic/2025_wkndrs_a_2_pop-up_poster/01.jpg",
    "slides": [
@@ -1082,7 +1174,7 @@ const WORKS = {
   {
    "year": "2025",
    "company": "wkndrs",
-   "title": "sale",
+   "title": "spring sale",
    "desc": "",
    "img": "assets/work/graphic/2025_wkndrs_a_1_spring_sale/01.jpg",
    "slides": [
