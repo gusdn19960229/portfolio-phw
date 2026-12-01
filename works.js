@@ -1006,6 +1006,18 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "new website",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_zy_new_website/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_zy_new_website/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "goodbye sale",
    "desc": "",
    "img": "assets/work/graphic/2026_wkndrs_z_goodbye_sale/01.jpg",
@@ -1015,6 +1027,18 @@ const WORKS = {
     },
     {
      "img": "assets/work/graphic/2026_wkndrs_z_goodbye_sale/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "sample sale",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_t_sample_sale/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_t_sample_sale/01.jpg"
     }
    ]
   },
@@ -1039,12 +1063,56 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "season off",
+   "desc": "",
+   "video": "assets/work/graphic/2026_wkndrs_m_season_off/01.mp4",
+   "silent": true,
+   "slides": [
+    {
+     "video": "assets/work/graphic/2026_wkndrs_m_season_off/01.mp4",
+     "silent": true
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_m_season_off/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "summer black friday",
    "desc": "",
    "img": "assets/work/graphic/2026_wkndrs_l_summer_black_friday/01.jpg",
    "slides": [
     {
      "img": "assets/work/graphic/2026_wkndrs_l_summer_black_friday/01.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "heights exchange pop-up",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_k_heights_exchange_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_k_heights_exchange_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_k_heights_exchange_pop-up/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "style fest week",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_jz_style_fest_week/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_jz_style_fest_week/01.jpg"
     }
    ]
   },
@@ -1066,6 +1134,39 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "mid season sale",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_b_mid_season_sale/01.png",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_b_mid_season_sale/01.png"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_b_mid_season_sale/02.png"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_b_mid_season_sale/03.png"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "lotte world mall pop-up",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_a_z_lotte_world_mall_pop-up/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_a_z_lotte_world_mall_pop-up/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_a_z_lotte_world_mall_pop-up/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "ajobyajo pop-up",
    "desc": "",
    "img": "assets/work/graphic/2026_wkndrs_a_pop-up_poster/01.jpg",
@@ -1075,6 +1176,18 @@ const WORKS = {
     },
     {
      "img": "assets/work/graphic/2026_wkndrs_a_pop-up_poster/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "holiday big sale",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_1_holiday_big_sale/01.jpg",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_1_holiday_big_sale/01.jpg"
     }
    ]
   },
