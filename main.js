@@ -118,6 +118,10 @@ function tick(t){
   }
   requestAnimationFrame(tick);
 }
+/* 원본 이미지를 미리 받아두기 (한 번 받은 건 다시 안 받음) */
+const warmed=new Set();
+const loadedFull=new Set();
+function preload(src){ if(warmed.has(src))return; warmed.add(src); const im=new Image(); im.decoding="async"; im.onload=()=>loadedFull.add(src); im.src=src; }
 /* 크게 보기: 화살표·방향키·밀기로 넘기고, 빈 곳이나 close, Esc 로 닫음 */
 let viewer=null;
 function openViewer(slides,title,from){
@@ -132,8 +136,14 @@ function openViewer(slides,title,from){
     if(s.video){ m.controls=m.autoplay=m.loop=m.playsInline=true; m.muted=!s.sound; m.src=s.video;
       m.onloadedmetadata=()=>m.style.setProperty("--r",m.videoWidth/m.videoHeight);
       if(s.sound)m.play().catch(()=>{ m.muted=true; m.play().catch(()=>{}); });   /* 소리 재생이 막히면 음소거로 */
-    } else { m.src=s.img; m.alt=title; }
+    } else {   /* 작은 썸네일을 먼저 띄우고, 원본이 다 받아지면 바꿔 끼움 */
+      m.alt=title; const t=s.img.replace("assets/work/","assets/thumb/")+".webp";
+      if(warmed.has(s.img)&&loadedFull.has(s.img)) m.src=s.img;
+      else { m.src=t; m.onerror=()=>{ m.onerror=null; m.src=s.img; };
+        const full=new Image(); full.onload=()=>{ loadedFull.add(s.img); if(m.isConnected){ m.onerror=null; m.src=s.img; } }; full.src=s.img; warmed.add(s.img); }
+    }
     stage.replaceChildren(m); count.textContent=slides.length>1?`${i+1} / ${slides.length}`:"";
+    [i+1,i-1,i+2].forEach(k=>{ const t=slides[(k+slides.length)%slides.length]; if(t&&t.img)preload(t.img); });   /* 다음·이전 장을 미리 받아둠 */
   };
   const close=button("close","close","close",closeViewer);
   box.append(stage,count,close);
@@ -171,7 +181,7 @@ function pile(items){
   order.forEach(([,w,id],z)=>{
     const b=el("button","photo"); b.type="button"; b.setAttribute("aria-label",`archive ${id+1}`);
     const m=el(w.video?"video":"img"), size=Math.round(base*rnd(.7,1.15));
-    if(w.video){ m.muted=m.loop=m.playsInline=true; m.preload="metadata"; m.src=w.video+"#t=0.001"; } else { m.src=w.img; m.alt=""; m.draggable=false; }
+    if(w.video){ m.muted=m.loop=m.playsInline=true; m.preload="metadata"; m.src=w.video+"#t=0.001"; } else { m.src=w.thumb||w.img; m.onerror=()=>{ m.onerror=null; m.src=w.img; }; m.alt=""; m.draggable=false; m.decoding="async"; }
     m.style.maxWidth=m.style.maxHeight=size+"px";
     const c=cells[z]%cols, r=Math.floor(cells[z]/cols);
     let x=(c+.5+rnd(-.55,.55))/cols, y=(r+.5+rnd(-.55,.55))/rows;
@@ -316,9 +326,11 @@ function show(){
       const fig=el("figure"); let media;
       if(w.video){ media=el("video"); media.muted=media.loop=media.playsInline=true; media.preload="metadata"; media.src=w.video+"#t=0.001";   /* 첫 장면을 미리 보여줌 */ media.setAttribute("aria-label",w.title); }
       else {
-        const img=el("img"); img.src=w.img; img.alt=w.title;
+        const img=el("img"); img.src=w.thumb||w.img; img.onerror=()=>{ img.onerror=null; img.src=w.img; }; img.alt=w.title; img.decoding="async"; if(i>9)img.loading="lazy";   /* 목록은 작은 썸네일, 크게 보기는 원본 */
+        const warm=()=>{ (w.slides||[{img:w.img}]).slice(0,2).forEach(s=>s.img&&preload(s.img)); };   /* 마우스를 올리면 원본을 미리 받아둠 */
         media=el("button","thumb"); media.type="button"; media.append(img);
         media.onclick=()=>openViewer(w.slides||[{img:w.img}],w.title,media);
+        media.addEventListener("pointerenter",warm,{once:true}); media.addEventListener("focus",warm,{once:true});
       }
       /* 설명이 있는 작업만 [+] 를 붙이고 눌러서 펼침. 없으면 그냥 제목 */
       const title=[w.year,w.company,w.title].filter(Boolean).join(" / ");

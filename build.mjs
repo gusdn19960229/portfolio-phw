@@ -1,5 +1,5 @@
 // assets/work/<폴더>/ 안의 파일을 읽어 works.js 를 자동 생성 (직접 고칠 필요 없음)
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { extname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -12,6 +12,8 @@ const kind = n => (VID.includes(extname(n).toLowerCase()) ? "video" : "img");
 /* 소리 트랙이 없는 mp4 는 silent 로 표시 (소리 버튼을 숨김) */
 const silent = path => /\.(mp4|mov)$/i.test(path) && !/hdlr[\s\S]{8}soun/.test(readFileSync(root + path, "latin1"));
 const url = path => path.split("/").map(encodeURIComponent).join("/");
+/* 목록용 작은 썸네일 (tools/thumbs.py 로 만든 assets/thumb/...webp). 없으면 원본을 씀 */
+const thumb = path => { const t = path.replace("assets/work/", "assets/thumb/") + ".webp"; return existsSync(root + t) ? { thumb: url(t) } : {}; };
 
 // 이름(연도_회사_제목)과 txt 에서 제목·설명 만들기
 function info(stem, txt) {
@@ -34,7 +36,7 @@ for (const dir of readdirSync(root + "assets/work", { withFileTypes: true }).fil
   if (dir.name === "archive") {
     const walk = path => readdirSync(root + path, { withFileTypes: true }).filter(e => !e.name.startsWith("."))
       .sort((a, b) => nfc(a.name).localeCompare(nfc(b.name), "en", { numeric: true }))
-      .flatMap(e => e.isDirectory() ? walk(path + e.name + "/") : isMedia(e.name) ? [{ [kind(e.name)]: url(path + e.name), ...(path.startsWith(base + "old/") && { old: true }) }] : []);
+      .flatMap(e => e.isDirectory() ? walk(path + e.name + "/") : isMedia(e.name) ? [{ [kind(e.name)]: url(path + e.name), ...(kind(e.name) === "img" && thumb(path + e.name)), ...(path.startsWith(base + "old/") && { old: true }) }] : []);
     works[dir.name] = walk(base);
     continue;
   }
@@ -55,11 +57,12 @@ for (const dir of readdirSync(root + "assets/work", { withFileTypes: true }).fil
         const meta = info(nfc(name), txt && base + name + "/" + txt);
         // 첫 번째가 영상이면 영상이 썸네일
         if (media[0].video) return [{ ...meta, ...media[0], ...(media.length > 1 && { slides: media }) }];
-        return [{ ...meta, img: media.find(m => m.img).img, slides: media }];
+        const first = inner.filter(isMedia).find(n => kind(n) === "img");
+        return [{ ...meta, img: media.find(m => m.img).img, ...thumb(base + name + "/" + first), slides: media }];
       }
       if (!isMedia(name)) return [];
       const stem = stemOf(name);
-      return [{ ...info(stem, texts.has(stem) && base + texts.get(stem)), [kind(name)]: url(base + name), ...(silent(base + name) && { silent: true }) }];
+      return [{ ...info(stem, texts.has(stem) && base + texts.get(stem)), [kind(name)]: url(base + name), ...(kind(name) === "img" && thumb(base + name)), ...(silent(base + name) && { silent: true }) }];
     });
 }
 writeFileSync(root + "works.js", "const WORKS = " + JSON.stringify(works, null, 1) + ";\n");
