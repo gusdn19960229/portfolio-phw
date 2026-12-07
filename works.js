@@ -1329,10 +1329,14 @@ const WORKS = {
    "title": "olga ad",
    "desc": "기획, 제작 (*ai credit)",
    "video": "assets/work/campaign/2025_wkndrs_olga_ad/01.mp4",
+   "prev": "assets/thumb/campaign/2025_wkndrs_olga_ad/01.mp4.prev.mp4",
+   "poster": "assets/thumb/campaign/2025_wkndrs_olga_ad/01.mp4.webp",
    "silent": true,
    "slides": [
     {
      "video": "assets/work/campaign/2025_wkndrs_olga_ad/01.mp4",
+     "prev": "assets/thumb/campaign/2025_wkndrs_olga_ad/01.mp4.prev.mp4",
+     "poster": "assets/thumb/campaign/2025_wkndrs_olga_ad/01.mp4.webp",
      "silent": true
     },
     {
@@ -1443,6 +1447,8 @@ const WORKS = {
    "title": "holiday contents",
    "desc": "기획, 제작",
    "video": "assets/work/campaign/2024_lmc_holiday_contents/01.mp4",
+   "prev": "assets/thumb/campaign/2024_lmc_holiday_contents/01.mp4.prev.mp4",
+   "poster": "assets/thumb/campaign/2024_lmc_holiday_contents/01.mp4.webp",
    "silent": true
   },
   {
@@ -1500,10 +1506,14 @@ const WORKS = {
    "title": "black friday",
    "desc": "",
    "video": "assets/work/graphic/2026_wkndrs_zz_black_friday/01.mp4",
+   "prev": "assets/thumb/graphic/2026_wkndrs_zz_black_friday/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2026_wkndrs_zz_black_friday/01.mp4.webp",
    "silent": true,
    "slides": [
     {
      "video": "assets/work/graphic/2026_wkndrs_zz_black_friday/01.mp4",
+     "prev": "assets/thumb/graphic/2026_wkndrs_zz_black_friday/01.mp4.prev.mp4",
+     "poster": "assets/thumb/graphic/2026_wkndrs_zz_black_friday/01.mp4.webp",
      "silent": true
     },
     {
@@ -1591,10 +1601,14 @@ const WORKS = {
    "title": "season off",
    "desc": "",
    "video": "assets/work/graphic/2026_wkndrs_m_season_off/01.mp4",
+   "prev": "assets/thumb/graphic/2026_wkndrs_m_season_off/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2026_wkndrs_m_season_off/01.mp4.webp",
    "silent": true,
    "slides": [
     {
      "video": "assets/work/graphic/2026_wkndrs_m_season_off/01.mp4",
+     "prev": "assets/thumb/graphic/2026_wkndrs_m_season_off/01.mp4.prev.mp4",
+     "poster": "assets/thumb/graphic/2026_wkndrs_m_season_off/01.mp4.webp",
      "silent": true
     },
     {
@@ -1737,6 +1751,8 @@ const WORKS = {
     },
     {
      "video": "assets/work/graphic/2026_wkndrs_0_archive_sale/02.mp4",
+     "prev": "assets/thumb/graphic/2026_wkndrs_0_archive_sale/02.mp4.prev.mp4",
+     "poster": "assets/thumb/graphic/2026_wkndrs_0_archive_sale/02.mp4.webp",
      "silent": true
     }
    ]
@@ -1760,6 +1776,8 @@ const WORKS = {
    "title": "blackfriday",
    "desc": "",
    "video": "assets/work/graphic/2025_wkndrs_z_4_blackfriday/01.mp4",
+   "prev": "assets/thumb/graphic/2025_wkndrs_z_4_blackfriday/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2025_wkndrs_z_4_blackfriday/01.mp4.webp",
    "silent": true
   },
   {
@@ -1768,6 +1786,8 @@ const WORKS = {
    "title": "long weekend sale",
    "desc": "",
    "video": "assets/work/graphic/2025_wkndrs_z_3_long_weekend_sale/01.mp4",
+   "prev": "assets/thumb/graphic/2025_wkndrs_z_3_long_weekend_sale/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2025_wkndrs_z_3_long_weekend_sale/01.mp4.webp",
    "silent": true
   },
   {
@@ -1776,10 +1796,14 @@ const WORKS = {
    "title": "warehouse sale",
    "desc": "",
    "video": "assets/work/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4",
+   "prev": "assets/thumb/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4.webp",
    "silent": true,
    "slides": [
     {
      "video": "assets/work/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4",
+     "prev": "assets/thumb/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4.prev.mp4",
+     "poster": "assets/thumb/graphic/2025_wkndrs_z_2_warehouse_sale/01.mp4.webp",
      "silent": true
     },
     {
@@ -1793,6 +1817,8 @@ const WORKS = {
    "title": "delivery notice",
    "desc": "*ai credit",
    "video": "assets/work/graphic/2025_wkndrs_delivery_notice/01.mp4",
+   "prev": "assets/thumb/graphic/2025_wkndrs_delivery_notice/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2025_wkndrs_delivery_notice/01.mp4.webp",
    "silent": true
   },
   {
@@ -1864,10 +1890,14 @@ const WORKS = {
    "title": "new year collage",
    "desc": "",
    "video": "assets/work/graphic/2024_lmc_new_year_collage/01.mp4",
+   "prev": "assets/thumb/graphic/2024_lmc_new_year_collage/01.mp4.prev.mp4",
+   "poster": "assets/thumb/graphic/2024_lmc_new_year_collage/01.mp4.webp",
    "silent": true,
    "slides": [
     {
      "video": "assets/work/graphic/2024_lmc_new_year_collage/01.mp4",
+     "prev": "assets/thumb/graphic/2024_lmc_new_year_collage/01.mp4.prev.mp4",
+     "poster": "assets/thumb/graphic/2024_lmc_new_year_collage/01.mp4.webp",
      "silent": true
     },
     {
@@ -1951,6 +1981,8 @@ const WORKS = {
     },
     {
      "video": "assets/work/graphic/2024_lmc_event_package/04.mp4",
+     "prev": "assets/thumb/graphic/2024_lmc_event_package/04.mp4.prev.mp4",
+     "poster": "assets/thumb/graphic/2024_lmc_event_package/04.mp4.webp",
      "silent": true
     }
    ]
@@ -2397,56 +2429,72 @@ const WORKS = {
    "company": "wkndrs",
    "title": "fw26 teaser",
    "desc": "편집, 음악",
-   "video": "assets/work/video/2026_wkndrs_z_fw26_teaser.mp4"
+   "video": "assets/work/video/2026_wkndrs_z_fw26_teaser.mp4",
+   "prev": "assets/thumb/video/2026_wkndrs_z_fw26_teaser.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2026_wkndrs_z_fw26_teaser.mp4.webp"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "release video",
    "desc": "wkndrs x krackerhouse 콜라보 발매 티징\n촬영, 편집, 음악",
-   "video": "assets/work/video/2026_wkndrs_tsss.mp4"
+   "video": "assets/work/video/2026_wkndrs_tsss.mp4",
+   "prev": "assets/thumb/video/2026_wkndrs_tsss.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2026_wkndrs_tsss.mp4.webp"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "teaser bgm",
    "desc": "wkndrs x champion 콜라보 티징\n음악",
-   "video": "assets/work/video/2026_wkndrs_collab_teaser.mp4"
+   "video": "assets/work/video/2026_wkndrs_collab_teaser.mp4",
+   "prev": "assets/thumb/video/2026_wkndrs_collab_teaser.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2026_wkndrs_collab_teaser.mp4.webp"
   },
   {
    "year": "2026",
    "company": "wkndrs",
    "title": "blackfriday",
    "desc": "wkndrs 블랙 프라이데이 마케팅\n기획, 제작 (*ai credit), 음악",
-   "video": "assets/work/video/2026_wkndrs_blackfriday.mp4"
+   "video": "assets/work/video/2026_wkndrs_blackfriday.mp4",
+   "prev": "assets/thumb/video/2026_wkndrs_blackfriday.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2026_wkndrs_blackfriday.mp4.webp"
   },
   {
    "year": "2025",
    "company": "wkndrs",
    "title": "season teaser",
    "desc": "wkndrs FW25 시즌 발매 티징\n편집",
-   "video": "assets/work/video/2025_wkndrs_season_teaser.mp4"
+   "video": "assets/work/video/2025_wkndrs_season_teaser.mp4",
+   "prev": "assets/thumb/video/2025_wkndrs_season_teaser.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2025_wkndrs_season_teaser.mp4.webp"
   },
   {
    "year": "2025",
    "company": "personal",
    "title": "ai study",
    "desc": "",
-   "video": "assets/work/video/2025_personal_ai_study.mp4"
+   "video": "assets/work/video/2025_personal_ai_study.mp4",
+   "prev": "assets/thumb/video/2025_personal_ai_study.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2025_personal_ai_study.mp4.webp"
   },
   {
    "year": "2024",
    "company": "lmc",
    "title": "metro lucky box",
    "desc": "lmc 지하철 드롭 이벤트 마케팅\n기획, 촬영, 편집",
-   "video": "assets/work/video/2024_LMC_METRO_LUCKY_BOX.mp4"
+   "video": "assets/work/video/2024_LMC_METRO_LUCKY_BOX.mp4",
+   "prev": "assets/thumb/video/2024_LMC_METRO_LUCKY_BOX.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2024_LMC_METRO_LUCKY_BOX.mp4.webp"
   },
   {
    "year": "2023",
    "company": "lmc",
    "title": "puma custom",
    "desc": "lmc x puma 콜라보 상품 마케팅\n기획, 편집",
-   "video": "assets/work/video/2023_LMCxPUMA_VTG.mp4"
+   "video": "assets/work/video/2023_LMCxPUMA_VTG.mp4",
+   "prev": "assets/thumb/video/2023_LMCxPUMA_VTG.mp4.prev.mp4",
+   "poster": "assets/thumb/video/2023_LMCxPUMA_VTG.mp4.webp"
   }
  ]
 };

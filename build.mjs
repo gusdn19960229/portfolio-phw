@@ -13,6 +13,8 @@ const kind = n => (VID.includes(extname(n).toLowerCase()) ? "video" : "img");
 const silent = path => /\.(mp4|mov)$/i.test(path) && !/hdlr[\s\S]{8}soun/.test(readFileSync(root + path, "latin1"));
 const url = path => path.split("/").map(encodeURIComponent).join("/");
 /* 목록용 작은 썸네일 (tools/thumbs.py 로 만든 assets/thumb/...webp). 없으면 원본을 씀 */
+/* 영상: 목록용 가벼운 미리보기(prev)와 첫 장면 사진(poster). 크게 볼 때는 원본 */
+const vthumb = path => { const t = path.replace("assets/work/", "assets/thumb/"); return existsSync(root + t + ".prev.mp4") ? { prev: url(t + ".prev.mp4"), poster: url(t + ".webp") } : {}; };
 const thumb = path => { const t = path.replace("assets/work/", "assets/thumb/") + ".webp"; return existsSync(root + t) ? { thumb: url(t) } : {}; };
 
 // 이름(연도_회사_제목)과 txt 에서 제목·설명 만들기
@@ -36,7 +38,7 @@ for (const dir of readdirSync(root + "assets/work", { withFileTypes: true }).fil
   if (dir.name === "archive") {
     const walk = path => readdirSync(root + path, { withFileTypes: true }).filter(e => !e.name.startsWith("."))
       .sort((a, b) => nfc(a.name).localeCompare(nfc(b.name), "en", { numeric: true }))
-      .flatMap(e => e.isDirectory() ? walk(path + e.name + "/") : isMedia(e.name) ? [{ [kind(e.name)]: url(path + e.name), ...(kind(e.name) === "img" && thumb(path + e.name)), ...(path.startsWith(base + "old/") && { old: true }) }] : []);
+      .flatMap(e => e.isDirectory() ? walk(path + e.name + "/") : isMedia(e.name) ? [{ [kind(e.name)]: url(path + e.name), ...(kind(e.name) === "img" ? thumb(path + e.name) : vthumb(path + e.name)), ...(path.startsWith(base + "old/") && { old: true }) }] : []);
     works[dir.name] = walk(base);
     continue;
   }
@@ -51,7 +53,7 @@ for (const dir of readdirSync(root + "assets/work", { withFileTypes: true }).fil
         // 폴더 하나 = 작업 하나. 안의 파일은 이름 순서대로 넘겨봄 (첫 번째가 썸네일)
         const inner = readdirSync(root + base + name).filter(n => !n.startsWith("."))
           .sort((a, b) => nfc(a).localeCompare(nfc(b), "en", { numeric: true }));
-        const media = inner.filter(isMedia).map(n => ({ [kind(n)]: url(base + name + "/" + n), ...(silent(base + name + "/" + n) && { silent: true }) }));
+        const media = inner.filter(isMedia).map(n => ({ [kind(n)]: url(base + name + "/" + n), ...(kind(n) === "video" && vthumb(base + name + "/" + n)), ...(silent(base + name + "/" + n) && { silent: true }) }));
         if (!media.length) return [];
         const txt = inner.find(n => extname(n).toLowerCase() === ".txt");
         const meta = info(nfc(name), txt && base + name + "/" + txt);
@@ -62,7 +64,7 @@ for (const dir of readdirSync(root + "assets/work", { withFileTypes: true }).fil
       }
       if (!isMedia(name)) return [];
       const stem = stemOf(name);
-      return [{ ...info(stem, texts.has(stem) && base + texts.get(stem)), [kind(name)]: url(base + name), ...(kind(name) === "img" && thumb(base + name)), ...(silent(base + name) && { silent: true }) }];
+      return [{ ...info(stem, texts.has(stem) && base + texts.get(stem)), [kind(name)]: url(base + name), ...(kind(name) === "img" ? thumb(base + name) : vthumb(base + name)), ...(silent(base + name) && { silent: true }) }];
     });
 }
 writeFileSync(root + "works.js", "const WORKS = " + JSON.stringify(works, null, 1) + ";\n");

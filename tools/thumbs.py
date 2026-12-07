@@ -31,9 +31,27 @@ for d, _, files in os.walk(SRC):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         im.save(dst, "WEBP", quality=80, method=6)
         made += 1
+# 영상: 목록용 가벼운 미리보기(.prev.mp4, 소리 없음·작은 크기)와 첫 장면 사진(.webp)
+import subprocess
+for d, _, files in os.walk(SRC):
+    for f in files:
+        if not f.lower().endswith((".mp4", ".mov", ".webm")):
+            continue
+        src = os.path.join(d, f)
+        out = os.path.join(DST, os.path.relpath(src, SRC))
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        if not (os.path.exists(out + ".prev.mp4") and os.path.getmtime(out + ".prev.mp4") >= os.path.getmtime(src)):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "scale='min(540,iw)':-2",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-maxrate", "900k", "-bufsize", "1800k", "-pix_fmt", "yuv420p",
+                            "-movflags", "+faststart", out + ".prev.mp4"], check=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-frames:v", "1", "-vf", "scale='min(640,iw)':-2",
+                            "-q:v", "80", out + ".webp"], check=True)
+            made += 1
 # 원본이 지워진 썸네일 정리
 for d, _, files in os.walk(DST):
     for f in files:
-        if not os.path.exists(os.path.join(SRC, os.path.relpath(os.path.join(d, f), DST))[:-5]):
+        orig = os.path.relpath(os.path.join(d, f), DST)
+        orig = orig[:-9] if orig.endswith(".prev.mp4") else orig[:-5]
+        if not os.path.exists(os.path.join(SRC, orig)):
             os.remove(os.path.join(d, f))
 print("thumbs made:", made)
