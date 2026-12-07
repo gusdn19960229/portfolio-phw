@@ -994,6 +994,34 @@ const WORKS = {
    "thumb": "assets/thumb/archive/2026_wkndrs/11.jpg.webp"
   },
   {
+   "img": "assets/work/archive/2026_wkndrs/12.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/12.jpg.webp"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/13.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/13.jpg.webp"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/14.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/14.jpg.webp"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/15.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/15.jpg.webp"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/16.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/16.jpg.webp"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/17.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/17.jpg.webp"
+  },
+  {
+   "img": "assets/work/archive/2026_wkndrs/18.jpg",
+   "thumb": "assets/thumb/archive/2026_wkndrs/18.jpg.webp"
+  },
+  {
    "img": "assets/work/archive/old/01.png",
    "thumb": "assets/thumb/archive/old/01.png.webp",
    "old": true
@@ -1453,6 +1481,22 @@ const WORKS = {
   {
    "year": "2026",
    "company": "wkndrs",
+   "title": "fw26 season off",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_zzz_fw26_season_off/01.jpg",
+   "thumb": "assets/thumb/graphic/2026_wkndrs_zzz_fw26_season_off/01.jpg.webp",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_zzz_fw26_season_off/01.jpg"
+    },
+    {
+     "img": "assets/work/graphic/2026_wkndrs_zzz_fw26_season_off/02.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
    "title": "black friday",
    "desc": "",
    "video": "assets/work/graphic/2026_wkndrs_zz_black_friday/01.mp4",
@@ -1525,6 +1569,19 @@ const WORKS = {
     },
     {
      "img": "assets/work/graphic/2026_wkndrs_sale_ad/03.jpg"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "company": "wkndrs",
+   "title": "chuseok holiday",
+   "desc": "",
+   "img": "assets/work/graphic/2026_wkndrs_n_chuseok_holiday/01.jpg",
+   "thumb": "assets/thumb/graphic/2026_wkndrs_n_chuseok_holiday/01.jpg.webp",
+   "slides": [
+    {
+     "img": "assets/work/graphic/2026_wkndrs_n_chuseok_holiday/01.jpg"
     }
    ]
   },
